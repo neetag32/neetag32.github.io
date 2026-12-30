@@ -18,10 +18,8 @@ I build enterprise applications with **C#, .NET 8, React, Angular and Azure**, a
 - **[claims-rag-assistant](https://github.com/neetag32/claims-rag-assistant):** .NET 10 API that answers policy questions with citations, using retrieval over made-up documents.
 - **[order-events-microservices](https://github.com/neetag32/order-events-microservices):** Two .NET services using the outbox pattern, retries and an idempotent consumer.
 - **[document-intake-portal](https://github.com/neetag32/document-intake-portal):** React and ASP.NET Core app for chunked file uploads with server-side validation.
-
-<!-- Once angular-performance-lab is published, move this line into the list above:
 - **[angular-performance-lab](https://github.com/neetag32/angular-performance-lab):** Angular and .NET API performance comparison with 50,000 made-up claims.
--->
+
 
 ## Tech stack
 
